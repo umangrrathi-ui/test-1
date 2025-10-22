@@ -1,0 +1,28 @@
+# Lead Generation Tool Dependencies
+
+# Web scraping and HTTP requests
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+selenium>=4.15.0
+
+# Google API
+google-maps-services>=2.5.3
+
+# Excel file handling
+openpyxl>=3.1.2
+pandas>=2.1.0
+
+# Email validation and extraction
+email-validator>=2.1.0
+python-dotenv>=1.0.0
+
+# Rate limiting and retries
+ratelimit>=2.2.1
+tenacity>=8.2.3
+
+# User agent rotation
+fake-useragent>=1.4.0
+
+# Progress bars
+tqdm>=4.66.0
