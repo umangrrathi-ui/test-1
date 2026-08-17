@@ -1,4 +1,4 @@
-# Lead Generation Tool Dependencies
+# Lead Generation + Competitor Research Tool Dependencies
 
 # Web scraping and HTTP requests
 requests>=2.31.0
@@ -26,3 +26,6 @@ fake-useragent>=1.4.0
 
 # Progress bars
 tqdm>=4.66.0
+
+# DNS records for the competitor digital footprint (optional but recommended)
+dnspython>=2.4.0

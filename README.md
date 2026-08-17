@@ -2,6 +2,12 @@
 
 A powerful Python-based tool that helps you find business leads based on keywords and location. The tool automatically searches Google Places, extracts contact information from websites, finds LinkedIn profiles, and exports everything to a well-formatted Excel spreadsheet.
 
+> **Also in this repo:** the [Competitor Research Tool](COMPETITOR_RESEARCH.md) —
+> give it a competitor's domain and it profiles their complete digital
+> footprint: tech and ad pixels, Google rankings, site health, Meta/Google ad
+> creatives, Instagram, Facebook, TikTok, X, YouTube, LinkedIn, and reviews.
+> `python competitor_research.py -c nike.com -k "running shoes"`
+
 ## Features
 
 - **Google Places Integration**: Search for businesses using keywords and location
